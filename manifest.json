@@ -1,0 +1,9 @@
+{
+  "name": "DWLITE ページ解析ツール",
+  "short_name": "DWLITE解析",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#2358c5",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
